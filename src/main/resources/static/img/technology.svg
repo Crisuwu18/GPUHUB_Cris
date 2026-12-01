@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600">
+  <defs>
+    <linearGradient id="b" x2="1" y2="1"><stop stop-color="#090e1b"/><stop offset="1" stop-color="#17133a"/></linearGradient>
+    <linearGradient id="c" x2="1"><stop stop-color="#dfff00"/><stop offset="1" stop-color="#8af5df"/></linearGradient>
+  </defs>
+  <rect width="1200" height="600" fill="url(#b)"/>
+  <g fill="none" stroke="#57427f" stroke-width="2" opacity=".8"><path d="M0 460 180 300l150 80 220-220 200 200 180-130 270 140"/><path d="M0 510 210 360l160 85 220-215 220 235 185-145 205 100"/></g>
+  <g transform="translate(420 105)">
+    <rect x="0" y="0" width="360" height="360" rx="42" fill="#10182a" stroke="url(#c)" stroke-width="8"/>
+    <rect x="68" y="68" width="224" height="224" rx="26" fill="#090d17" stroke="#75839b" stroke-width="5"/>
+    <path d="M150 120h60l-12 73h49l-99 100 19-78h-47z" fill="#dfff00"/>
+    <g stroke="#dfff00" stroke-width="7" stroke-linecap="round"><path d="M75-30v30m52-30v30m52-30v30m52-30v30m52-30v30M75 360v30m52-30v30m52-30v30m52-30v30m52-30v30M-30 75h30m-30 52h30m-30 52h30m-30 52h30m-30 52h30m360-208h30m-30 52h30m-30 52h30m-30 52h30m-30 52h30"/></g>
+  </g>
+  <circle cx="180" cy="155" r="7" fill="#dfff00"/><circle cx="980" cy="430" r="7" fill="#dfff00"/>
+</svg>

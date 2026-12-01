@@ -1,0 +1,2 @@
+-- Baseline placeholder. Flyway is enabled for future schema migrations.
+-- The existing application schema will be validated against Hibernate metadata.

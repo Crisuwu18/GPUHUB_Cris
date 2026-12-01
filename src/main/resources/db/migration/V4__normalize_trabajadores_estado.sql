@@ -1,0 +1,1 @@
+ALTER TABLE trabajadores MODIFY estado TINYINT NOT NULL DEFAULT 1;

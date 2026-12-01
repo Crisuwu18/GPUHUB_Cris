@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recuperar Contraseña - GPUHUB</title>
+    <link rel="icon" type="image/png" th:href="@{/img/g.PNG}">
+    <link rel="stylesheet" th:href="@{/css/login.css}">
+    <th:block th:replace="fragments/header :: head"></th:block>
+</head>
+<body class="fondo-login d-flex flex-column min-vh-100">
+  <!-- Contenedor para el efecto de partículas -->
+  <div id="particulas-container"></div>
+  <div th:replace="fragments/header :: header"></div>
+
+  <div class="contenedor-principal flex-grow-1 d-flex align-items-center justify-content-center">
+    <div class="contenedor-login">
+      <div class="tarjeta-login">
+        <div class="encabezado-login">
+          <h1>Recuperar Contraseña</h1>
+          <p>Te enviaremos un enlace temporal a tu correo</p>
+        </div>
+        <form class="formulario-login" th:action="@{/recuperar}" method="post">
+          <div th:if="${error}" class="mensaje-error" th:text="${error}"></div>
+          <div th:if="${mensajeExito}" class="mensaje-exito" th:text="${mensajeExito}"></div>
+          <input type="hidden" name="token" th:if="${token != null}" th:value="${token}">
+          <div class="grupo-formulario" th:if="${token == null}">
+            <label for="correo">Correo Electrónico</label>
+            <input type="email" id="correo" name="correo" required placeholder="Ingresa tu correo registrado" autofocus>
+          </div>
+          <div class="grupo-formulario" th:if="${token != null}">
+            <label for="nuevaContrasena">Nueva contraseña</label>
+            <input type="password" id="nuevaContrasena" name="nuevaContrasena" minlength="12" maxlength="72" required>
+          </div>
+          <div class="grupo-formulario" th:if="${token != null}">
+            <label for="confirmarContrasena">Confirmar contraseña</label>
+            <input type="password" id="confirmarContrasena" name="confirmarContrasena" minlength="12" maxlength="72" required>
+          </div>
+          <button type="submit" class="boton-primario"
+                  th:text="${token != null} ? 'Restablecer contraseña' : 'Enviar enlace'">Enviar enlace</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <div th:replace="fragments/footer :: footer"></div>
+  <div th:replace="fragments/footer :: scripts"></div>
+  <script>
+    function mostrarContrasena(id) {
+      const input = document.getElementById(id);
+      if (input.type === 'password') {
+        input.type = 'text';
+      } else {
+        input.type = 'password';
+      }
+    }
+  </script>
+</body>
+</html> 
